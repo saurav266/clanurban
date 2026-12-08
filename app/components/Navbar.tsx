@@ -34,14 +34,14 @@ export default function Navbar() {
   };
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b border-cu-border bg-white/95 backdrop-blur-md">
+    <header className="sticky top-0 z-50 w-full border-b border-neutral-200/70 bg-white/95 backdrop-blur-md">
       <div className="mx-auto flex h-[76px] max-w-[1280px] items-center justify-between gap-6 px-5 lg:px-8">
         {/* OFFICIAL BRAND LOGO */}
         <Link href="/" className="shrink-0" onClick={closeMenu}>
           <img
             src="/images/clan-urban-logo.png"
             alt="Clan Urban Private Limited"
-            className="h-11 w-auto object-contain"
+            className="h-10 w-auto object-contain sm:h-11"
           />
         </Link>
 
@@ -77,7 +77,7 @@ export default function Navbar() {
                       }`}
                     />
                     {isActive && (
-                      <span className="absolute -bottom-[27px] left-0 h-[3px] w-full rounded-full bg-cu-lime" />
+                      <span className="absolute -bottom-2.5 left-0 h-[3px] w-full rounded-full bg-[#a7eb36]" />
                     )}
                   </button>
 
@@ -115,7 +115,7 @@ export default function Navbar() {
                 >
                   {item.name}
                   {isActive && (
-                    <span className="absolute -bottom-[27px] left-0 h-[3px] w-full rounded-full bg-cu-lime" />
+                    <span className="absolute -bottom-2.5 left-0 h-[3px] w-full rounded-full bg-[#a7eb36]" />
                   )}
                 </Link>
               </div>
@@ -126,7 +126,7 @@ export default function Navbar() {
         {/* DESKTOP CTA */}
         <Link
           href="/contact"
-          className="hidden shrink-0 items-center gap-2 rounded-full bg-cu-forest-dark px-5 py-2.5 text-[13px] font-bold text-white transition-all hover:-translate-y-0.5 hover:bg-cu-forest lg:inline-flex"
+          className="hidden shrink-0 items-center gap-2 rounded-full bg-[#113d2a] px-6 py-2.5 text-[13px] font-bold text-white shadow-xs transition-all hover:-translate-y-0.5 hover:bg-cu-forest lg:inline-flex"
         >
           Get in Touch
           <ArrowRight size={15} />

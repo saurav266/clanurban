@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Navbar from "../../components/Navbar";
 import Footer from "../../components/Footer";
+import TanggyMenuSection from "./TanggyMenuSection";
 import {
   ArrowRight,
   ChevronDown,
@@ -8,7 +9,6 @@ import {
   ChefHat,
   Clock,
   Heart,
-  CheckCircle2,
   Sparkles,
   Flame,
 } from "lucide-react";
@@ -18,50 +18,6 @@ export const metadata = {
   description:
     "Discover Tanggy, Clan Urban's food experience platform connecting customers with authentic biryanis, rice meals, and local kitchens.",
 };
-
-const menuCategories = [
-  {
-    name: "Biryani (All Types)",
-    description:
-      "Fragrant, slow-cooked dum biryanis crafted with authentic spices and tender cuts.",
-    image: "/images/home/tanggy-biryani.jpg",
-  },
-  {
-    name: "Mutton Rice",
-    description:
-      "Hearty, flavour-packed mutton rice bowls prepared fresh in local kitchens.",
-    image:
-      "https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=900&q=85",
-  },
-  {
-    name: "Chicken Rice",
-    description:
-      "Classic spiced chicken rice meals perfect for quick lunches and comforting dinners.",
-    image:
-      "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=900&q=85",
-  },
-  {
-    name: "Fish Rice",
-    description:
-      "Coastal-inspired fish rice combos balanced with aromatic herbs and regional masalas.",
-    image:
-      "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=900&q=85",
-  },
-  {
-    name: "Egg Rice",
-    description:
-      "Wholesome, everyday egg rice favourites cooked to order for fast satisfaction.",
-    image:
-      "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=900&q=85",
-  },
-  {
-    name: "South Indian Dishes",
-    description:
-      "Authentic regional classics and homestyle meals from trusted neighbourhood kitchens.",
-    image:
-      "https://images.unsplash.com/photo-1630383249896-424e482df921?auto=format&fit=crop&w=900&q=85",
-  },
-];
 
 const experiences = [
   {
@@ -161,53 +117,7 @@ export default function TanggyPage() {
         </section>
 
         {/* 2. MENU HIGHLIGHTS */}
-        <section id="menu" className="bg-white py-16">
-          <div className="mx-auto max-w-[1240px] px-5">
-            <div className="mb-10 text-center">
-              <div className="mb-2.5 flex items-center justify-center gap-3.5 text-xs font-extrabold uppercase tracking-[2px] text-cu-tanggy-purple before:h-[1.5px] before:w-14 before:bg-cu-tanggy-purple/30 before:content-[''] after:h-[1.5px] after:w-14 after:bg-cu-tanggy-purple/30 after:content-['']">
-                TANGGY™ SIGNATURE RANGE
-              </div>
-              <h2 className="font-[var(--font-heading)] text-[28px] font-extrabold tracking-[-0.8px] text-cu-ink sm:text-[38px]">
-                Good Food. Great Moments.
-              </h2>
-              <p className="mt-2 text-[15px] text-cu-muted">
-                Crafted by local kitchens and delivered hot and fresh to your
-                table.
-              </p>
-            </div>
-
-            <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-              {menuCategories.map((item) => (
-                <article
-                  key={item.name}
-                  className="group overflow-hidden rounded-2xl border border-neutral-200 bg-white shadow-xs transition-all hover:-translate-y-0.5 hover:border-cu-tanggy-purple/40 hover:shadow-md"
-                >
-                  <div className="relative h-48 overflow-hidden bg-neutral-100">
-                    <img
-                      src={item.image}
-                      alt={item.name}
-                      className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
-                    />
-                  </div>
-                  <div className="p-6">
-                    <div className="mb-2.5 flex items-center gap-2.5">
-                      <CheckCircle2
-                        size={18}
-                        className="shrink-0 text-cu-tanggy-purple"
-                      />
-                      <h3 className="font-[var(--font-heading)] text-lg font-extrabold text-[#13231e]">
-                        {item.name}
-                      </h3>
-                    </div>
-                    <p className="text-sm leading-relaxed text-[#4e5a56]">
-                      {item.description}
-                    </p>
-                  </div>
-                </article>
-              ))}
-            </div>
-          </div>
-        </section>
+        <TanggyMenuSection />
 
         {/* 3. EXPERIENCE PILLARS */}
         <section className="border-y border-cu-border bg-cu-surface py-16">
