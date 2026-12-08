@@ -42,9 +42,9 @@ export default function Footer() {
       />
 
       <div className="relative mx-auto max-w-[1260px] px-5 lg:px-8">
-        <div className="grid grid-cols-1 gap-8 border-b border-white/15 pb-9 sm:grid-cols-2 lg:grid-cols-[1.25fr_0.8fr_0.8fr_0.95fr_1.4fr]">
+        <div className="grid grid-cols-2 gap-6 border-b border-white/15 pb-8 sm:gap-8 sm:pb-9 lg:grid-cols-[1.25fr_0.8fr_0.8fr_0.95fr_1.4fr]">
           {/* BRAND LOCKUP */}
-          <div className="lg:pr-6">
+          <div className="col-span-2 sm:col-span-1 lg:pr-6">
             <Link href="/" className="mb-3.5 flex items-center gap-3">
               <svg
                 width="36"
@@ -136,7 +136,7 @@ export default function Footer() {
           </div>
 
           {/* FOLLOW US */}
-          <div>
+          <div className="col-span-2 sm:col-span-1">
             <h4 className="mb-3.5 font-[var(--font-heading)] text-[15px] font-bold text-white">
               Follow Us
             </h4>
@@ -202,7 +202,7 @@ export default function Footer() {
           </div>
 
           {/* NEWSLETTER */}
-          <div className="lg:border-l lg:border-white/15 lg:pl-7">
+          <div className="col-span-2 sm:col-span-1 lg:border-l lg:border-white/15 lg:pl-7">
             <h4 className="mb-1.5 font-[var(--font-heading)] text-[15px] font-bold text-white">
               Subscribe to Our Newsletter
             </h4>
@@ -242,7 +242,7 @@ export default function Footer() {
         </div>
 
         {/* BOTTOM BAR */}
-        <div className="flex flex-wrap items-center justify-between gap-3.5 pt-5 text-[12.5px] text-white/80">
+        <div className="flex flex-wrap items-center justify-center gap-3 pt-5 text-center text-[12.5px] text-white/80 sm:justify-between sm:text-left">
           <p>© 2026 Clan Urban Private Limited. All Rights Reserved.</p>
 
           <div className="flex flex-wrap items-center gap-3">
