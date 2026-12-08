@@ -21,7 +21,6 @@ import {
   Snowflake,
   Eye,
   Mail,
-  Phone,
   MapPin,
   Leaf,
   Layers,
@@ -175,10 +174,7 @@ export default function Home() {
 
       <main className="bg-white text-cu-ink">
         {/* 1. HERO SECTION */}
-        <section
-          id="home"
-          className="relative overflow-hidden bg-[#f7fcf2]"
-        >
+        <section id="home" className="relative overflow-hidden bg-[#f7fcf2]">
           {/* Soft organic lime/mint ambient washes on edges */}
           <div
             className="pointer-events-none absolute -left-32 top-1/4 h-[420px] w-[420px] rounded-full bg-[#b8f34b]/20 blur-[90px]"
@@ -219,10 +215,13 @@ export default function Home() {
             />
           </svg>
 
-          <div className="relative mx-auto grid max-w-[1320px] grid-cols-1 items-center gap-8 px-5 py-10 lg:grid-cols-[0.88fr_1.12fr] lg:gap-8 lg:px-8 lg:py-12">
+          <div className="relative mx-auto grid max-w-[1320px] grid-cols-1 items-center gap-7 px-4 py-8 sm:gap-8 sm:px-5 sm:py-10 lg:grid-cols-[0.88fr_1.12fr] lg:gap-8 lg:px-8 lg:py-12">
             <div>
-              <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-neutral-200/90 bg-white px-3.5 py-1.5 text-[11px] font-bold uppercase tracking-[1.8px] text-[#3f4c47] shadow-xs">
-                <span className="inline-flex items-end gap-[2px]" aria-hidden="true">
+              <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-neutral-200/90 bg-white px-3 py-1.5 text-[10px] font-bold uppercase tracking-[1.3px] text-[#3f4c47] shadow-xs sm:mb-5 sm:px-3.5 sm:text-[11px] sm:tracking-[1.8px]">
+                <span
+                  className="inline-flex items-end gap-[2px]"
+                  aria-hidden="true"
+                >
                   <span className="h-2 w-[2.5px] rounded-full bg-[#9ce22b]" />
                   <span className="h-3 w-[2.5px] rounded-full bg-[#9ce22b]" />
                   <span className="h-4 w-[2.5px] rounded-full bg-[#9ce22b]" />
@@ -230,30 +229,30 @@ export default function Home() {
                 Clan Urban (OPC) Private Limited
               </div>
 
-              <h1 className="mb-5 font-[var(--font-heading)] text-[38px] font-extrabold leading-[1.06] tracking-[-1.5px] text-[#13231e] sm:text-[46px] lg:text-[52px]">
+              <h1 className="mb-4 font-[var(--font-heading)] text-[31px] font-extrabold leading-[1.1] tracking-[-1px] text-[#13231e] sm:mb-5 sm:text-[46px] sm:leading-[1.06] sm:tracking-[-1.5px] lg:text-[52px]">
                 Reimagining the Way{" "}
                 <span className="block">
                   India{" "}
                   <span className="relative z-10 inline-block">
                     Buys Food.
                     <span
-                      className="absolute bottom-1 left-0 -z-10 h-3.5 w-full -rotate-1 rounded-full bg-gradient-to-r from-[#b8f34b]/85 via-[#a8f034]/80 to-[#b8f34b]/50"
+                      className="absolute bottom-1 left-0 -z-10 h-3 w-full -rotate-1 rounded-full bg-gradient-to-r from-[#b8f34b]/85 via-[#a8f034]/80 to-[#b8f34b]/50 sm:h-3.5"
                       aria-hidden="true"
                     />
                   </span>
                 </span>
               </h1>
 
-              <p className="mb-7 max-w-[490px] text-[15.5px] leading-[1.7] text-[#52605b]">
+              <p className="mb-6 max-w-[490px] text-[14.5px] leading-[1.65] text-[#52605b] sm:mb-7 sm:text-[15.5px] sm:leading-[1.7]">
                 Clan Urban Private Limited is a technology-driven food commerce
                 company building consumer brands, digital platforms and
                 connected food ecosystems.
               </p>
 
-              <div className="flex flex-wrap items-center gap-3.5">
+              <div className="flex flex-wrap items-center gap-3 sm:gap-3.5">
                 <a
                   href="#businesses"
-                  className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#b6f342] to-[#98e722] px-7 py-3.5 text-sm font-extrabold text-[#13231e] shadow-[0_12px_26px_-6px_rgba(152,231,34,0.75)] transition-all hover:-translate-y-0.5 hover:brightness-95"
+                  className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-gradient-to-r from-[#b6f342] to-[#98e722] px-6 py-3 text-sm font-extrabold text-[#13231e] shadow-[0_12px_26px_-6px_rgba(152,231,34,0.75)] transition-all hover:-translate-y-0.5 hover:brightness-95 sm:w-auto sm:px-7 sm:py-3.5"
                 >
                   Explore Our Brands
                   <ArrowRight size={16} />
@@ -261,7 +260,7 @@ export default function Home() {
 
                 <a
                   href="#about"
-                  className="inline-flex items-center gap-2 rounded-full border border-neutral-300/80 bg-white px-6 py-3.5 text-sm font-semibold text-[#13231e] shadow-2xs transition-all hover:border-[#13231e]/40"
+                  className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-neutral-300/80 bg-white px-6 py-3 text-sm font-semibold text-[#13231e] shadow-2xs transition-all hover:border-[#13231e]/40 sm:w-auto sm:py-3.5"
                 >
                   Know More About Us
                   <ChevronDown size={16} />
@@ -269,34 +268,34 @@ export default function Home() {
               </div>
 
               {/* Hero Bottom Feature Strip */}
-              <div className="mt-8 grid max-w-[530px] grid-cols-1 gap-4 pt-2 sm:grid-cols-3 sm:gap-0 sm:divide-x sm:divide-neutral-200/80">
-                <div className="flex items-center gap-3 sm:pr-4">
-                  <span className="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-[#ebfcd4] text-[#2a6b24]">
-                    <Leaf size={17} />
+              <div className="mt-6 grid max-w-[530px] grid-cols-3 gap-2 border-t border-neutral-200/70 pt-4 sm:mt-8 sm:gap-0 sm:border-t-0 sm:pt-2 sm:divide-x sm:divide-neutral-200/80">
+                <div className="flex flex-col items-center gap-1.5 text-center sm:flex-row sm:gap-3 sm:pr-4 sm:text-left">
+                  <span className="grid h-8 w-8 shrink-0 place-items-center rounded-xl bg-[#ebfcd4] text-[#2a6b24] sm:h-9 sm:w-9">
+                    <Leaf size={16} />
                   </span>
-                  <span className="text-[12.5px] font-bold leading-snug text-[#13231e]">
+                  <span className="text-[11px] font-bold leading-snug text-[#13231e] sm:text-[12.5px]">
                     Food Commerce
                     <br />
                     &amp; Brands
                   </span>
                 </div>
 
-                <div className="flex items-center gap-3 sm:px-4">
-                  <span className="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-[#ebfcd4] text-[#2a6b24]">
-                    <Layers size={17} />
+                <div className="flex flex-col items-center gap-1.5 text-center sm:flex-row sm:gap-3 sm:px-4 sm:text-left">
+                  <span className="grid h-8 w-8 shrink-0 place-items-center rounded-xl bg-[#ebfcd4] text-[#2a6b24] sm:h-9 sm:w-9">
+                    <Layers size={16} />
                   </span>
-                  <span className="text-[12.5px] font-bold leading-snug text-[#13231e]">
+                  <span className="text-[11px] font-bold leading-snug text-[#13231e] sm:text-[12.5px]">
                     Technology
                     <br />
                     Platforms
                   </span>
                 </div>
 
-                <div className="flex items-center gap-3 sm:pl-4">
-                  <span className="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-[#ebfcd4] text-[#2a6b24]">
-                    <Network size={17} />
+                <div className="flex flex-col items-center gap-1.5 text-center sm:flex-row sm:gap-3 sm:pl-4 sm:text-left">
+                  <span className="grid h-8 w-8 shrink-0 place-items-center rounded-xl bg-[#ebfcd4] text-[#2a6b24] sm:h-9 sm:w-9">
+                    <Network size={16} />
                   </span>
-                  <span className="text-[12.5px] font-bold leading-snug text-[#13231e]">
+                  <span className="text-[11px] font-bold leading-snug text-[#13231e] sm:text-[12.5px]">
                     Connected
                     <br />
                     Food Ecosystems
@@ -305,7 +304,7 @@ export default function Home() {
               </div>
             </div>
 
-            <div className="relative mx-auto w-full max-w-[700px] pb-3 pt-1 lg:mx-0 lg:max-w-none">
+            <div className="relative mx-auto w-full max-w-[700px] px-2 pb-3 pt-1 sm:px-0 lg:mx-0 lg:max-w-none">
               <svg
                 viewBox="-12 0 632 420"
                 className="h-auto w-full overflow-visible drop-shadow-[0_24px_45px_rgba(19,35,30,0.14)]"
@@ -421,8 +420,11 @@ export default function Home() {
               </svg>
 
               {/* Floating Operating Brands badge */}
-              <div className="relative z-20 -mt-4 ml-2 inline-flex items-center gap-3 rounded-2xl border border-white/15 bg-[#0f3a26] px-4 py-2.5 text-white shadow-xl sm:absolute sm:bottom-11 sm:-left-2 sm:ml-0 sm:mt-0">
-                <span className="inline-flex items-end gap-[3px]" aria-hidden="true">
+              <div className="relative z-20 mx-auto -mt-3 flex w-fit items-center gap-3 rounded-2xl border border-white/15 bg-[#0f3a26] px-4 py-2.5 text-white shadow-xl sm:absolute sm:bottom-11 sm:-left-2 sm:mx-0 sm:mt-0 sm:inline-flex">
+                <span
+                  className="inline-flex items-end gap-[3px]"
+                  aria-hidden="true"
+                >
                   <span className="h-2 w-1 rounded-full bg-[#b8f34b]" />
                   <span className="h-3.5 w-1 rounded-full bg-[#b8f34b]" />
                   <span className="h-4.5 w-1 rounded-full bg-[#b8f34b]" />
@@ -458,7 +460,10 @@ export default function Home() {
           <div className="relative mx-auto max-w-[1320px] px-5 lg:px-8">
             <div className="mb-8 text-center">
               <div className="mb-2 inline-flex items-center gap-2 rounded-full border border-neutral-200/90 bg-white px-4 py-1 text-[12px] font-bold uppercase tracking-[1.8px] text-[#3f4c47] shadow-xs">
-                <span className="inline-flex items-end gap-[2px]" aria-hidden="true">
+                <span
+                  className="inline-flex items-end gap-[2px]"
+                  aria-hidden="true"
+                >
                   <span className="h-2 w-[2.5px] rounded-full bg-[#8be422]" />
                   <span className="h-3 w-[2.5px] rounded-full bg-[#8be422]" />
                   <span className="h-4 w-[2.5px] rounded-full bg-[#8be422]" />
@@ -697,7 +702,10 @@ export default function Home() {
           <div className="relative mx-auto max-w-[1240px] px-5 lg:px-8">
             <div className="mb-6 text-center">
               <div className="mb-2 inline-flex items-center gap-2 rounded-full border border-neutral-200/90 bg-white px-4 py-1 text-[12.5px] font-bold uppercase tracking-[1.8px] text-[#3f4c47] shadow-xs">
-                <span className="inline-flex items-end gap-[2px]" aria-hidden="true">
+                <span
+                  className="inline-flex items-end gap-[2px]"
+                  aria-hidden="true"
+                >
                   <span className="h-2 w-[2.5px] rounded-full bg-[#8be422]" />
                   <span className="h-3 w-[2.5px] rounded-full bg-[#8be422]" />
                   <span className="h-4 w-[2.5px] rounded-full bg-[#8be422]" />
@@ -1669,9 +1677,10 @@ export default function Home() {
                 </Link>
               </div>
 
+
               <div className="relative z-10 grid grid-cols-1 gap-3">
                 <a
-                  href="mailto:info@clanurban.com"
+                  href="mailto:talktous@clanurban.in"
                   className="flex items-center gap-3.5 rounded-2xl border border-neutral-200/80 bg-white px-4 py-3.5 shadow-2xs transition-all hover:-translate-y-0.5 hover:border-[#98e722]"
                 >
                   <div className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-[#eefbe0] text-[#1f5c23]">
@@ -1682,24 +1691,7 @@ export default function Home() {
                       Email Us
                     </span>
                     <strong className="text-[14px] font-extrabold text-[#0f3a20]">
-                      info@clanurban.com
-                    </strong>
-                  </div>
-                </a>
-
-                <a
-                  href="tel:+910000000000"
-                  className="flex items-center gap-3.5 rounded-2xl border border-neutral-200/80 bg-white px-4 py-3.5 shadow-2xs transition-all hover:-translate-y-0.5 hover:border-[#98e722]"
-                >
-                  <div className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-[#eefbe0] text-[#1f5c23]">
-                    <Phone size={18} />
-                  </div>
-                  <div>
-                    <span className="block text-[10.5px] font-bold uppercase tracking-wider text-[#64746e]">
-                      Call Us
-                    </span>
-                    <strong className="text-[14px] font-extrabold text-[#0f3a20]">
-                      +91 XXXXX XXXXX
+                      talktous@clanurban.in
                     </strong>
                   </div>
                 </a>
@@ -1726,18 +1718,33 @@ export default function Home() {
               >
                 <svg
                   viewBox="0 0 180 160"
-                  className="h-36 w-40 drop-shadow-[0_14px_24px_rgba(78,164,36,0.2)]"
+                  className="h-48 w-52 drop-shadow-[0_14px_24px_rgba(78,164,36,0.2)]"
                 >
                   <defs>
-                    <linearGradient id="pin-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <linearGradient
+                      id="pin-grad"
+                      x1="0%"
+                      y1="0%"
+                      x2="100%"
+                      y2="100%"
+                    >
                       <stop offset="0%" stopColor="#b8f34b" />
                       <stop offset="100%" stopColor="#58b324" />
                     </linearGradient>
                   </defs>
                   {/* Folded Map */}
-                  <polygon points="18,128 60,112 60,145 18,154" fill="#d9f99d" />
-                  <polygon points="60,112 108,124 108,154 60,145" fill="#f1fce4" />
-                  <polygon points="108,124 156,110 156,142 108,154" fill="#c3f574" />
+                  <polygon
+                    points="18,128 60,112 60,145 18,154"
+                    fill="#d9f99d"
+                  />
+                  <polygon
+                    points="60,112 108,124 108,154 60,145"
+                    fill="#f1fce4"
+                  />
+                  <polygon
+                    points="108,124 156,110 156,142 108,154"
+                    fill="#c3f574"
+                  />
                   <path
                     d="M 18 128 L 60 112 L 108 124 L 156 110"
                     fill="none"
