@@ -241,6 +241,68 @@ export default function ContactPage() {
               </h2>
             </div>
 
+
+            {/* General Business Enquiries */}
+            <div className="mb-6 rounded-3xl border border-neutral-200 bg-[#f9faf9] p-7 sm:p-8">
+              <div className="grid grid-cols-1 items-center gap-6 lg:grid-cols-[1.2fr_0.8fr]">
+                <div>
+                  <div className="mb-3 flex items-center gap-3.5">
+                    <div className="grid h-11 w-11 place-items-center rounded-xl border border-[#d8f1a8] bg-[#f4fce7] text-[#3f6a0c]">
+                      <Building2 size={20} />
+                    </div>
+                    <div>
+                      <span className="block text-[10px] font-bold uppercase tracking-[1.6px] text-[#4e7c10]">
+                        Corporate &amp; General Desk
+                      </span>
+                      <h3 className="font-[var(--font-heading)] text-xl font-extrabold text-[#13231e]">
+                        General Business Enquiries
+                      </h3>
+                    </div>
+                  </div>
+                  <p className="text-sm leading-relaxed text-[#4e5a56]">
+                    For general information about Clan Urban, our business
+                    activities, operating brands, corporate information or other
+                    enquiries:
+                  </p>
+                </div>
+
+                <div className="grid grid-cols-1 gap-3 rounded-2xl border border-neutral-200/80 bg-white p-5 text-sm sm:grid-cols-3 lg:grid-cols-1">
+                  <div>
+                    <span className="block text-[11px] font-bold uppercase tracking-wider text-[#4e5a56]">
+                      Company
+                    </span>
+                    <span className="font-semibold text-[#13231e]">
+                      Clan Urban (OPC) Private Limited
+                    </span>
+                  </div>
+                  <div>
+                    <span className="block text-[11px] font-bold uppercase tracking-wider text-[#4e5a56]">
+                      Website
+                    </span>
+                    <a
+                      href="https://www.clanurban.in"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="font-semibold text-[#13231e] hover:text-[#4e7c10] hover:underline"
+                    >
+                      www.clanurban.in
+                    </a>
+                  </div>
+                  <div>
+                    <span className="block text-[11px] font-bold uppercase tracking-wider text-[#4e5a56]">
+                      Email
+                    </span>
+                    <a
+                      href="mailto:talktous@clanurban.in"
+                      className="font-semibold text-[#13231e] hover:text-[#4e7c10] hover:underline"
+                    >
+                      talktous@clanurban.in
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
             {/* Row 1: Customer Support & Vendor/Restaurant Partnership */}
             <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
               {/* Customer Support */}

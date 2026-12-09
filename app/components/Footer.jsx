@@ -15,6 +15,7 @@ const moreLinks = [
   { name: "Our Vision", href: "/vision" },
   { name: "Partner With Us", href: "/partner" },
   { name: "Careers", href: "/careers" },
+  { name: "FAQ", href: "/faq" },
   { name: "Contact Us", href: "/contact" },
 ];
 
