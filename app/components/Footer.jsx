@@ -15,7 +15,6 @@ const moreLinks = [
   { name: "Our Vision", href: "/vision" },
   { name: "Partner With Us", href: "/partner" },
   { name: "Careers", href: "/careers" },
-  { name: "FAQ", href: "/faq" },
   { name: "Contact Us", href: "/contact" },
 ];
 
@@ -255,6 +254,12 @@ export default function Footer() {
             </span>
             <Link href="/terms-and-conditions" className="hover:text-[#a8f034]">
               Terms &amp; Conditions
+            </Link>
+            <span className="text-white/30" aria-hidden="true">
+              |
+            </span>
+            <Link href="/faq" className="hover:text-[#a8f034]">
+              FAQ
             </Link>
             <span className="text-white/30" aria-hidden="true">
               |
