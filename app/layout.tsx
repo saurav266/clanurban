@@ -30,6 +30,12 @@ export const metadata: Metadata = {
       "Explore chicken, mutton, fish and seafood with Clan Urban.",
   },
 
+  icons: {
+    icon: "/images/icon-logo.png",
+    shortcut: "/images/icon-logo.png",
+    apple: "/images/icon-logo.png",
+  },
+
   robots: {
     index: true,
     follow: true,
